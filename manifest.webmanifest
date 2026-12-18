@@ -1,0 +1,16 @@
+{
+  "name": "Pixel Monsters: Apex Ridge",
+  "short_name": "Pixel Monsters",
+  "description": "Battle, catch and evolve pixel monsters by answering biology review questions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a1c2c",
+  "theme_color": "#29366f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

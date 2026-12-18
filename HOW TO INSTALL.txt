@@ -1,0 +1,39 @@
+PIXEL MONSTERS: APEX RIDGE - PHONE APP VERSION
+==============================================
+
+This folder is the game set up to work like an app. When students add it to
+their home screen, it opens full-screen with its own icon, and it keeps working
+if the Wi-Fi drops (sending results still needs internet).
+
+WHAT'S IN THE FOLDER
+- index.html ............ the game (same 75 questions, same Google Form link)
+- manifest.webmanifest .. tells phones the app's name, icon and colors
+- sw.js ................. lets the game load offline
+- icon-*.png, apple-touch-icon.png ... the home-screen icons
+
+1. PUT IT ON A WEBSITE
+   Upload ALL of these files together, in the same folder, to any website host
+   that serves plain files over https (for example GitHub Pages or Netlify, or
+   ask your school's tech staff). Install and offline play only work from a
+   real https web address, not from a file opened on a computer or from Google Drive.
+
+2. SHARE THE LINK WITH STUDENTS
+   iPhone (Safari): tap Share, then "Add to Home Screen".
+   Android (Chrome): tap the 3-dot menu, then "Add to Home screen" or "Install app".
+   The game also shows students these steps the first time they open it.
+
+3. TELL STUDENTS TO ALWAYS OPEN IT FROM THE ICON
+   On iPhones, the home-screen app and Safari keep separate saved progress.
+   If a student starts in Safari and then switches to the icon (or changes
+   phones), they can move their progress with Menu > Save code.
+
+UPDATING THE GAME LATER
+   Replace index.html on your website, then open sw.js and change
+   "pixel-monsters-v1" to "pixel-monsters-v2" (v3 next time, and so on) and
+   upload it too. Students get the new version the next time they open the app
+   with internet.
+
+YOUR GOOGLE FORM
+   Nothing changes. The FORM_PREFILL_URL line near the top of index.html is
+   the same as before. "Send results" now opens the form from a button instead
+   of a pop-up window, so phones don't block it.
